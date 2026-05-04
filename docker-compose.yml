@@ -1,0 +1,122 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: nexcore-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: nexcore
+      POSTGRES_PASSWORD: nexcore_pass
+      POSTGRES_DB: nexcore_auth
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    networks:
+      - nexcore-network
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U nexcore"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  mssql:
+    image: mcr.microsoft.com/mssql/server:2022-latest
+    container_name: nexcore-mssql
+    restart: unless-stopped
+    environment:
+      ACCEPT_EULA: "Y"
+      SA_PASSWORD: "NexCore_Str0ng!"
+      MSSQL_PID: Developer
+    ports:
+      - "1433:1433"
+    volumes:
+      - mssql_data:/var/opt/mssql
+    networks:
+      - nexcore-network
+
+  mongodb:
+    image: mongo:7
+    container_name: nexcore-mongodb
+    restart: unless-stopped
+    environment:
+      MONGO_INITDB_ROOT_USERNAME: nexcore
+      MONGO_INITDB_ROOT_PASSWORD: nexcore_pass
+      MONGO_INITDB_DATABASE: nexcore_cms
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongodb_data:/data/db
+    networks:
+      - nexcore-network
+
+  redis:
+    image: redis:7-alpine
+    container_name: nexcore-redis
+    restart: unless-stopped
+    command: redis-server --requirepass nexcore_pass --appendonly yes
+    ports:
+      - "6379:6379"
+    volumes:
+      - redis_data:/data
+    networks:
+      - nexcore-network
+
+  rabbitmq:
+    image: rabbitmq:3.13-management-alpine
+    container_name: nexcore-rabbitmq
+    restart: unless-stopped
+    environment:
+      RABBITMQ_DEFAULT_USER: nexcore
+      RABBITMQ_DEFAULT_PASS: nexcore_pass
+      RABBITMQ_DEFAULT_VHOST: nexcore_vhost
+    ports:
+      - "5672:5672"
+      - "15672:15672"
+    volumes:
+      - rabbitmq_data:/var/lib/rabbitmq
+    networks:
+      - nexcore-network
+
+  elasticsearch:
+    image: docker.elastic.co/elasticsearch/elasticsearch:8.13.0
+    container_name: nexcore-elasticsearch
+    restart: unless-stopped
+    environment:
+      - discovery.type=single-node
+      - xpack.security.enabled=false
+      - ES_JAVA_OPTS=-Xms512m -Xmx512m
+      - cluster.name=nexcore-cluster
+    ports:
+      - "9200:9200"
+    volumes:
+      - elasticsearch_data:/usr/share/elasticsearch/data
+    networks:
+      - nexcore-network
+
+  seq:
+    image: datalust/seq:latest
+    container_name: nexcore-seq
+    restart: unless-stopped
+    user: root
+    environment:
+      ACCEPT_EULA: "Y"
+    ports:
+      - "5341:5341"
+      - "8081:80"
+    volumes:
+      - seq_data:/data
+    networks:
+      - nexcore-network
+
+volumes:
+  postgres_data:
+  mssql_data:
+  mongodb_data:
+  redis_data:
+  rabbitmq_data:
+  elasticsearch_data:
+  seq_data:
+
+networks:
+  nexcore-network:
+    driver: bridge

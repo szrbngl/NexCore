@@ -1,0 +1,6 @@
+@NexCore.Analytics_HostAddress = http://localhost:5016
+
+GET {{NexCore.Analytics_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

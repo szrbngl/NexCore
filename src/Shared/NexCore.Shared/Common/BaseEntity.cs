@@ -1,0 +1,14 @@
+namespace NexCore.Shared.Common;
+public abstract class BaseEntity
+{
+    public Guid Id { get; set; } = Guid.NewGuid();
+    public DateTime CreatedAt { get; set; } = DateTime.UtcNow;
+    public DateTime? UpdatedAt { get; set; }
+    public Guid? CreatedBy { get; set; }
+    public Guid? UpdatedBy { get; set; }
+    public bool IsDeleted { get; set; } = false;
+    public DateTime? DeletedAt { get; set; }
+    public Guid? DeletedBy { get; set; }
+    public void Delete(Guid deletedBy) { IsDeleted = true; DeletedAt = DateTime.UtcNow; DeletedBy = deletedBy; }
+    public void SetUpdated(Guid updatedBy) { UpdatedAt = DateTime.UtcNow; UpdatedBy = updatedBy; }
+}

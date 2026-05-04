@@ -1,0 +1,31 @@
+# Build
+bin/
+obj/
+
+# User files
+*.user
+*.suo
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Visual Studio
+.vs/
+
+# Node (varsa)
+node_modules/
+
+# Secrets
+appsettings.Development.json
+appsettings.*.json
+
+# IIS / publish
+wwwroot/uploads/
+
+# Rider / VSCode
+.idea/
+.vscode/

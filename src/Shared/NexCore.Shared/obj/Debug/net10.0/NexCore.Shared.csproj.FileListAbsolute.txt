@@ -1,0 +1,13 @@
+C:\Users\Sezer Bingöl\NexCore\src\Shared\NexCore.Shared\bin\Debug\net10.0\NexCore.Shared.deps.json
+C:\Users\Sezer Bingöl\NexCore\src\Shared\NexCore.Shared\bin\Debug\net10.0\NexCore.Shared.dll
+C:\Users\Sezer Bingöl\NexCore\src\Shared\NexCore.Shared\bin\Debug\net10.0\NexCore.Shared.pdb
+C:\Users\Sezer Bingöl\NexCore\src\Shared\NexCore.Shared\obj\Debug\net10.0\NexCore.Shared.csproj.AssemblyReference.cache
+C:\Users\Sezer Bingöl\NexCore\src\Shared\NexCore.Shared\obj\Debug\net10.0\NexCore.Shared.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Sezer Bingöl\NexCore\src\Shared\NexCore.Shared\obj\Debug\net10.0\NexCore.Shared.AssemblyInfoInputs.cache
+C:\Users\Sezer Bingöl\NexCore\src\Shared\NexCore.Shared\obj\Debug\net10.0\NexCore.Shared.AssemblyInfo.cs
+C:\Users\Sezer Bingöl\NexCore\src\Shared\NexCore.Shared\obj\Debug\net10.0\NexCore.Shared.csproj.CoreCompileInputs.cache
+C:\Users\Sezer Bingöl\NexCore\src\Shared\NexCore.Shared\obj\Debug\net10.0\NexCore.Shared.dll
+C:\Users\Sezer Bingöl\NexCore\src\Shared\NexCore.Shared\obj\Debug\net10.0\refint\NexCore.Shared.dll
+C:\Users\Sezer Bingöl\NexCore\src\Shared\NexCore.Shared\obj\Debug\net10.0\NexCore.Shared.pdb
+C:\Users\Sezer Bingöl\NexCore\src\Shared\NexCore.Shared\obj\Debug\net10.0\ref\NexCore.Shared.dll
+C:\Users\Sezer Bingöl\NexCore\src\Shared\NexCore.Shared\obj\Debug\net10.0\NexCore.Shared.sourcelink.json

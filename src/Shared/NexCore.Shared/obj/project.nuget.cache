@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "g3S98gwyueY=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Sezer Bingöl\\NexCore\\src\\Shared\\NexCore.Shared\\NexCore.Shared.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Sezer Bingöl\\.nuget\\packages\\microsoft.extensions.dependencyinjection\\10.0.7\\microsoft.extensions.dependencyinjection.10.0.7.nupkg.sha512",
+    "C:\\Users\\Sezer Bingöl\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\10.0.7\\microsoft.extensions.dependencyinjection.abstractions.10.0.7.nupkg.sha512"
+  ],
+  "logs": []
+}

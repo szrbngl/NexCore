@@ -1,0 +1,16 @@
+<Solution>
+  <Folder Name="/src/" />
+  <Folder Name="/src/Gateway/">
+    <Project Path="src/Gateway/NexCore.Gateway/NexCore.Gateway.csproj" />
+  </Folder>
+  <Folder Name="/src/Services/">
+    <Project Path="src/Services/NexCore.Analytics/NexCore.Analytics.csproj" />
+    <Project Path="src/Services/NexCore.Auth/NexCore.Auth.csproj" />
+    <Project Path="src/Services/NexCore.CMS/NexCore.CMS.csproj" />
+    <Project Path="src/Services/NexCore.Finance/NexCore.Finance.csproj" />
+    <Project Path="src/Services/NexCore.HR/NexCore.HR.csproj" />
+  </Folder>
+  <Folder Name="/src/Shared/">
+    <Project Path="src/Shared/NexCore.Shared/NexCore.Shared.csproj" />
+  </Folder>
+</Solution>
